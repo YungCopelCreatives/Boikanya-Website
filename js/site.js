@@ -33,6 +33,13 @@
       });
     }
 
+    // Review buttons: use the Google links from site-config.js when set
+    var mapsSearch = "https://www.google.com/maps/search/?api=1&query=Boikanya+Biokinetics+Centurion";
+    document.querySelectorAll("a[data-reviews]").forEach(function (a) {
+      var url = a.getAttribute("data-reviews") === "write" ? (cfg.googleWriteReviewUrl || cfg.googleReviewsUrl) : cfg.googleReviewsUrl;
+      a.href = url || mapsSearch;
+    });
+
     // Fade sections in as they scroll into view on the new pages
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var targets = document.querySelectorAll(".bk-page main > section:not(.bk-hero) .container > *");

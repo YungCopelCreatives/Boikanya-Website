@@ -53,7 +53,7 @@ NAV = [
     ("resources", "Resources", "blog.html", [
         ("Blog", "@blog"),
         ("FAQ &amp; medical aid", "faq.html"),
-        ("Client stories", "testimonial.html"),
+        ("Reviews", "index.html#reviews"),
     ]),
     ("contact", "Contact", "contact.html", []),
 ]
