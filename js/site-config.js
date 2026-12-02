@@ -19,6 +19,6 @@ window.BOIKANYA_CONFIG = {
   // Google reviews. Paste the Google Business Profile links here when you have them:
   // "See reviews" = the profile's reviews link, "Leave a review" = the "Ask for reviews" share link
   // (looks like https://g.page/r/XXXX/review). Until then both buttons open a Google Maps search.
-  googleReviewsUrl: "",
+  googleReviewsUrl: "https://share.google/B5UyYu4PlJhDfWTWQ",
   googleWriteReviewUrl: ""
 };

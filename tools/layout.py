@@ -48,6 +48,7 @@ NAV = [
         ("Groups", "wellness.html#groups"),
         ("Youth", "wellness.html#youth"),
         ("Events", "wellness.html#events"),
+        ("January 2027 classes", "wellness.html#classes"),
     ]),
     ("about", "About", "about.html", []),
     ("resources", "Resources", "blog.html", [
@@ -140,6 +141,7 @@ def footer(p):
                             <li><a href="{p}blog.html" data-blog-link="1">Blog</a></li>
                             <li><a href="{p}faq.html">FAQ &amp; medical aid</a></li>
                             <li><a href="{p}contact.html">Contact</a></li>
+                            <li><a href="https://boikanya.kit.com/profile" target="_blank" rel="noopener">Newsletter</a></li>
                         </ul>
                     </div>
                     <div class="col-6 col-lg-3">
@@ -183,7 +185,8 @@ def footer(p):
                     </div>
                 </div>
                 <div class="bk-footer-bottom">
-                    <p>Boikanya Biokinetics services are provided within the applicable professional scope and regulatory requirements.</p>
+                    <p>Biokinetics services are provided by Duduetsang Keokame, Biokineticist (HPCSA Reg: 0040266, BHF Practice No: 1214810), within the applicable professional scope and regulatory requirements.</p>
+                    <p>Wellness programmes are provided by Boikanya Wellness (Pty) Ltd, a separate entity.</p>
                     <p>Individual responses to exercise vary and no specific outcome or result is guaranteed.</p>
                     <p>&copy; <span data-year>2026</span> Boikanya Biokinetics &amp; Wellness. Registered with the HPCSA and BASA.</p>
                 </div>
