@@ -14,5 +14,11 @@ window.BOIKANYA_CONFIG = {
 
   // Blog address. Leave as "" to use the blog on this site, or set the Kit blog URL,
   // e.g. "https://boikanya.kit.com/posts"
-  blogUrl: ""
+  blogUrl: "",
+
+  // Google reviews. Paste the Google Business Profile links here when you have them:
+  // "See reviews" = the profile's reviews link, "Leave a review" = the "Ask for reviews" share link
+  // (looks like https://g.page/r/XXXX/review). Until then both buttons open a Google Maps search.
+  googleReviewsUrl: "",
+  googleWriteReviewUrl: ""
 };

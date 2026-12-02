@@ -1,7 +1,9 @@
 {
   "redirects": [
     { "source": "/services/biokinetics.html", "destination": "/biokinetics.html", "permanent": true },
-    { "source": "/services/biokinetics", "destination": "/biokinetics.html", "permanent": true }
+    { "source": "/services/biokinetics", "destination": "/biokinetics.html", "permanent": true },
+    { "source": "/testimonial.html", "destination": "/#reviews", "permanent": false },
+    { "source": "/testimonial", "destination": "/#reviews", "permanent": false }
   ],
   "headers": [
     {

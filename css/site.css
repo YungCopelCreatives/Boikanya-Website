@@ -985,3 +985,4 @@ body:not(.bk-page) .bento-card-dark .btn-luxury-secondary i { color: var(--bk-in
 body:not(.bk-page) .bento-card-dark .bg-light.text-dark { color: var(--bk-ink) !important; }
 body:not(.bk-page) .bento-card-dark .text-primary,
 body:not(.bk-page) .bento-card-dark .text-white-50 { color: rgba(255, 255, 255, 0.78) !important; }
+.bk-reviews-cta .bk-lead { max-width: 560px; }
